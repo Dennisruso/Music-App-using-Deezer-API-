@@ -1,0 +1,145 @@
+  <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VibeTunes - Your Personal Music Experience</title>
+  <meta name="description" content="VibeTunes - A beautiful, modern music streaming app with curated playlists and top tracks">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <div class="header-container">
+      <h1 id="app-title">VibeTunes</h1>
+      <div class="search-container">
+        <svg class="search-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <circle cx="11" cy="11" r="8"></circle>
+          <path d="m21 21-4.35-4.35"></path>
+        </svg>
+        <input
+          id="search-input"
+          type="text"
+          placeholder="Search songs, artists..."
+        />
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Main Player Section -->
+    <section id="player-section">
+      <div class="player-card">
+        <!-- Album Cover -->
+        <div id="album-cover-container">
+          <div class="album-glow"></div>
+          <div id="current-song-cover"></div>
+        </div>
+
+        <!-- Song Info -->
+        <div id="song-info">
+          <h2 id="song-title">Cosmic Journey</h2>
+          <p id="artist-name">Stellar Sounds</p>
+        </div>
+
+        <!-- Progress Bar -->
+        <div id="progress-container">
+          <div class="time-display">
+            <span id="current-time">2:34</span>
+            <span id="total-time">5:47</span>
+          </div>
+          <div class="progress-track">
+            <div id="progress-bar"></div>
+          </div>
+        </div>
+
+        <!-- Player Controls -->
+        <div id="player-controls">
+          <button id="prev-button">
+            <svg class="prev-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M17 6 9 12l8 6V6zm-10 0h2v12h-2V6z"/>
+            </svg>
+          </button>
+          <button id="play-button">
+            <svg class="play-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M8 5v14l11-7z"/>
+            </svg>
+            <svg class="pause-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+              <rect x="6" y="4" width="4" height="16"/>
+              <rect x="14" y="4" width="4" height="16"/>
+            </svg>
+          </button>
+          <button id="next-button">
+            <svg class="next-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M7 6l8 6-8 6V6zm8 0v12h2V6h-2z"/>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Top Tracks Section -->
+    <section id="top-tracks-section">
+      <h3>Top Tracks</h3>
+      <div id="top-tracks-container">
+        <div class="track-item" id="track-1">
+          <div class="track-cover-container">
+            <div class="track-glow"></div>
+            <div class="track-cover" id="track-1-cover" style="background: linear-gradient(135deg, hsl(280, 80%, 35%), hsl(320, 70%, 45%));"></div>
+          </div>
+          <div class="track-info">
+            <p class="track-title" id="track-1-title">Neon Dreams</p>
+            <p class="track-artist" id="track-1-artist">Synthwave</p>
+          </div>
+        </div>
+
+        <div class="track-item" id="track-2">
+          <div class="track-cover-container">
+            <div class="track-glow"></div>
+            <div class="track-cover" id="track-2-cover" style="background: linear-gradient(135deg, hsl(30, 80%, 50%), hsl(350, 70%, 60%));"></div>
+          </div>
+          <div class="track-info">
+            <p class="track-title" id="track-2-title">Sunset Vibes</p>
+            <p class="track-artist" id="track-2-artist">Lofi Beats</p>
+          </div>
+        </div>
+
+        <div class="track-item" id="track-3">
+          <div class="track-cover-container">
+            <div class="track-glow"></div>
+            <div class="track-cover" id="track-3-cover" style="background: linear-gradient(135deg, hsl(140, 60%, 45%), hsl(180, 60%, 50%));"></div>
+          </div>
+          <div class="track-info">
+            <p class="track-title" id="track-3-title">Indie Roads</p>
+            <p class="track-artist" id="track-3-artist">The Wanderers</p>
+          </div>
+        </div>
+
+        <div class="track-item" id="track-4">
+          <div class="track-cover-container">
+            <div class="track-glow"></div>
+            <div class="track-cover" id="track-4-cover" style="background: linear-gradient(135deg, hsl(260, 70%, 50%), hsl(300, 70%, 55%));"></div>
+          </div>
+          <div class="track-info">
+            <p class="track-title" id="track-4-title">Soul Sessions</p>
+            <p class="track-artist" id="track-4-artist">Velvet Voice</p>
+          </div>
+        </div>
+
+        <div class="track-item" id="track-5">
+          <div class="track-cover-container">
+            <div class="track-glow"></div>
+            <div class="track-cover" id="track-5-cover" style="background: linear-gradient(135deg, hsl(200, 80%, 50%), hsl(230, 70%, 60%));"></div>
+          </div>
+          <div class="track-info">
+            <p class="track-title" id="track-5-title">City Lights</p>
+            <p class="track-artist" id="track-5-artist">Pop Wave</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
